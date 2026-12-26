@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="340" viewBox="0 0 1060 340" role="img" aria-labelledby="title description">
+  <title id="title">Calcite Wrapped 2026 静态发布架构</title>
+  <desc id="description">GitHub Actions 每周查询 Calcite 的 PR 和 JIRA 问题，生成按用户名索引的 JSON，构建静态页面并部署到 GitHub Pages。浏览器本地完成筛选和海报导出。</desc>
+  <rect width="1060" height="340" rx="8" fill="#080e20"/>
+  <g font-family="system-ui,sans-serif" fill="#f6f8ff">
+    <text x="34" y="46" font-weight="700" font-size="24">Calcite Wrapped <tspan fill="#57edbc">2026</tspan></text>
+    <text x="1026" y="45" text-anchor="end" font-size="14" fill="#a6b3cd">每周一 03:17 UTC · 支持手动运行</text>
+    <rect x="250" y="80" width="503" height="197" rx="8" stroke="#659fff" stroke-dasharray="6 6" fill="#0c1631"/>
+    <text x="275" y="110" font-size="15" font-weight="600" fill="#84b4ff">GitHub Actions</text>
+    <g fill="#151e37" stroke="#34466b">
+      <rect x="34" y="100" width="168" height="62" rx="8"/>
+      <rect x="34" y="200" width="168" height="62" rx="8"/>
+      <rect x="274" y="134" width="194" height="114" rx="8"/>
+      <rect x="535" y="134" width="194" height="114" rx="8"/>
+      <rect x="800" y="134" width="226" height="114" rx="8"/>
+    </g>
+    <g text-anchor="middle" font-size="16" font-weight="600">
+      <text x="118" y="137">GitHub GraphQL</text>
+      <text x="118" y="237">Apache JIRA</text>
+      <text x="371" y="166">collect.mjs</text>
+      <text x="632" y="166">build.mjs</text>
+      <text x="913" y="166">GitHub Pages</text>
+    </g>
+    <g font-size="14" text-anchor="middle" fill="#bac8e3">
+      <text x="371" y="198">分页、去重、按用户聚合</text>
+      <text x="371" y="223" fill="#57edbc">public/data/2026.json</text>
+      <text x="632" y="198">内嵌数据、样式与脚本</text>
+      <text x="632" y="223" fill="#57edbc">dist/index.html</text>
+      <text x="913" y="198">静态站点</text>
+      <text x="913" y="223" fill="#57edbc">?user=用户名</text>
+    </g>
+    <path d="M202 131h24v60h44m-68 40h24v-40m242 0h62m199 0h67" stroke="#57edbc" stroke-width="2" fill="none"/>
+    <path d="M274 191l-10-6v12zM535 191l-10-6v12zM800 191l-10-6v12z" fill="#57edbc"/>
+    <text x="34" y="311" font-size="15" fill="#bac8e3">浏览器在本地按用户名筛选、绘制图表、生成二维码并导出 9:16 PNG 海报。</text>
+  </g>
+</svg>

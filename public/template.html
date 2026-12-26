@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080e20">
+  <meta name="description" content="Your year of pull requests, code reviews and achievements in Apache Calcite.">
+  <title>Calcite Wrapped 2026</title>
+  <link rel="icon" href="art/mark.png">
+  <!-- styles -->
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="https://calcite.apache.org/" target="_blank" rel="noopener">
+      <img alt="" width="34" height="34" id="mark">Apache Calcite
+    </a>
+    <div class="actions">
+      <div id="finder">
+        <button id="open-search" title="Find a contributor" aria-label="Find a contributor"></button>
+        <div class="field">
+          <span id="magnifier"></span>
+          <input id="query" type="text" autocomplete="off" spellcheck="false" autocapitalize="off"
+            placeholder="Search username" aria-label="Search contributor username" role="combobox"
+            aria-autocomplete="list" aria-expanded="false" aria-controls="results">
+          <button id="cancel" aria-label="Close search" hidden></button>
+        </div>
+        <div id="results" role="listbox" aria-label="Contributors" hidden></div>
+      </div>
+      <button id="copy" aria-label="Copy link" title="Copy link"></button>
+      <button id="save" aria-label="Save image" title="Save image"></button>
+    </div>
+  </header>
+  <main id="report"></main>
+  <dialog aria-labelledby="modal-heading">
+    <button id="close" aria-label="Close"></button>
+    <div id="modal-content"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+  <!-- scripts -->
+</body>
+</html>
